@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+venv/
+
+# Environment variables & secrets
+.env
+*.pem
+
+# Build outputs
+dist/
+build/
+
+# OS & Editor files
+.DS_Store
+.vscode/
