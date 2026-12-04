@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 310" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="iconGrad" x1="25%" y1="100%" x2="75%" y2="0%">
+      <stop offset="0%" stop-color="#22438f" />
+      <stop offset="50%" stop-color="#3a75b3" />
+      <stop offset="100%" stop-color="#5399c6" />
+    </linearGradient>
+
+    
+    <linearGradient id="pixelGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4d86b6" />
+      <stop offset="100%" stop-color="#60a3cc" />
+    </linearGradient>
+  </defs>
+
+  
+  <g transform="translate(-45, -62) scale(0.41)">
+    
+    <path fill="url(#iconGrad)" d="
+      M 255 195
+      L 542 195
+      C 556 195, 563 203, 561 217
+      L 559 245
+      C 557 259, 565 267, 579 267
+      L 610 267
+      C 624 267, 631 275, 629 289
+      L 626 320
+      C 624 334, 632 342, 646 342
+      L 675 342
+      C 688 342, 694 350, 692 363
+      L 688 391
+      C 686 403, 678 409, 665 409
+      L 624 409
+      C 612 409, 606 415, 604 428
+      L 559 785
+      C 554 826, 518 854, 476 854
+      L 402 854
+      C 358 854, 330 823, 336 779
+      L 379 430
+      C 381 416, 374 409, 360 409
+      L 208 409
+      C 170 409, 148 377, 155 340
+      L 169 265
+      C 178 221, 211 195, 255 195
+      Z
+    " />
+
+    
+    
+    <path fill="url(#pixelGrad)" d="
+      M 596 195 L 632 195 C 643 195, 648 201, 646 212 L 642 246 C 640 256, 634 261, 623 261 L 587 261 C 577 261, 572 255, 574 244 L 578 210 C 580 200, 586 195, 596 195 Z
+    " />
+    <path fill="url(#pixelGrad)" d="
+      M 666 263 L 702 263 C 713 263, 718 269, 716 280 L 712 314 C 710 324, 704 329, 693 329 L 657 329 C 647 329, 642 323, 644 312 L 648 278 C 650 268, 656 263, 666 263 Z
+    " />
+    <path fill="url(#pixelGrad)" d="
+      M 728 344 L 764 344 C 775 344, 780 350, 778 361 L 774 395 C 772 405, 766 410, 755 410 L 719 410 C 709 410, 704 404, 706 393 L 710 359 C 712 349, 718 344, 728 344 Z
+    " />
+
+    
+    <path fill="url(#pixelGrad)" d="
+      M 705 195 L 732 195 C 740 195, 744 200, 743 208 L 740 233 C 739 241, 734 245, 726 245 L 699 245 C 691 245, 687 240, 688 232 L 691 207 C 692 199, 697 195, 705 195 Z
+    " />
+    <path fill="url(#pixelGrad)" d="
+      M 757 256 L 784 256 C 792 256, 796 261, 795 269 L 792 294 C 791 302, 786 306, 778 306 L 751 306 C 743 306, 739 301, 740 293 L 743 268 C 744 260, 749 256, 757 256 Z
+    " />
+
+    
+    <path fill="url(#pixelGrad)" d="
+      M 813 195 L 840 195 C 848 195, 852 200, 851 208 L 848 233 C 847 241, 842 245, 834 245 L 807 245 C 799 245, 795 240, 796 232 L 799 207 C 800 199, 805 195, 813 195 Z
+    " />
+    <path fill="url(#pixelGrad)" d="
+      M 808 305 L 835 305 C 843 305, 847 310, 846 318 L 843 343 C 842 351, 837 355, 829 355 L 802 355 C 794 355, 790 350, 791 342 L 794 317 C 795 309, 800 305, 808 305 Z
+    " />
+  </g>
+
+  
+  <text x="322" y="206" font-family="&#39;Segoe UI&#39;, &#39;Roboto&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="154" font-weight="800" letter-spacing="4" fill="#23438f">TECHLINX</text>
+
+  
+  <text x="352" y="274" font-family="&#39;Segoe UI&#39;, &#39;Roboto&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="10.8" fill="#3b759e">Bridging Innovation</text>
+</svg>

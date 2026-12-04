@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082864" />
+      <stop offset="55%" stop-color="#0d418c" />
+      <stop offset="100%" stop-color="#1765c2" />
+    </linearGradient>
+
+    
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#04163a" flood-opacity="0.32" />
+    </filter>
+
+    
+    <linearGradient id="logoGrad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#134296" />
+      <stop offset="45%" stop-color="#0b61b1" />
+      <stop offset="100%" stop-color="#0083c9" />
+    </linearGradient>
+
+    
+    <linearGradient id="tileGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#114b9e" />
+      <stop offset="100%" stop-color="#0084cb" />
+    </linearGradient>
+
+    
+    <g id="techlinxLogo">
+      <path fill="url(#logoGrad)" d="
+        M 255 195
+        L 542 195
+        C 556 195, 563 203, 561 217
+        L 559 245
+        C 557 259, 565 267, 579 267
+        L 610 267
+        C 624 267, 631 275, 629 289
+        L 626 320
+        C 624 334, 632 342, 646 342
+        L 675 342
+        C 688 342, 694 350, 692 363
+        L 688 391
+        C 686 403, 678 409, 665 409
+        L 624 409
+        C 612 409, 606 415, 604 428
+        L 559 785
+        C 554 826, 518 854, 476 854
+        L 402 854
+        C 358 854, 330 823, 336 779
+        L 379 430
+        C 381 416, 374 409, 360 409
+        L 208 409
+        C 170 409, 148 377, 155 340
+        L 169 265
+        C 178 221, 211 195, 255 195
+        Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 596 195 L 632 195 C 643 195, 648 201, 646 212 L 642 246 C 640 256, 634 261, 623 261 L 587 261 C 577 261, 572 255, 574 244 L 578 210 C 580 200, 586 195, 596 195 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 666 263 L 702 263 C 713 263, 718 269, 716 280 L 712 314 C 710 324, 704 329, 693 329 L 657 329 C 647 329, 642 323, 644 312 L 648 278 C 650 268, 656 263, 666 263 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 728 344 L 764 344 C 775 344, 780 350, 778 361 L 774 395 C 772 405, 766 410, 755 410 L 719 410 C 709 410, 704 404, 706 393 L 710 359 C 712 349, 718 344, 728 344 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 705 195 L 732 195 C 740 195, 744 200, 743 208 L 740 233 C 739 241, 734 245, 726 245 L 699 245 C 691 245, 687 240, 688 232 L 691 207 C 692 199, 697 195, 705 195 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 757 256 L 784 256 C 792 256, 796 261, 795 269 L 792 294 C 791 302, 786 306, 778 306 L 751 306 C 743 306, 739 301, 740 293 L 743 268 C 744 260, 749 256, 757 256 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 813 195 L 840 195 C 848 195, 852 200, 851 208 L 848 233 C 847 241, 842 245, 834 245 L 807 245 C 799 245, 795 240, 796 232 L 799 207 C 800 199, 805 195, 813 195 Z
+      " />
+      <path fill="url(#tileGrad)" d="
+        M 808 305 L 835 305 C 843 305, 847 310, 846 318 L 843 343 C 842 351, 837 355, 829 355 L 802 355 C 794 355, 790 350, 791 342 L 794 317 C 795 309, 800 305, 808 305 Z
+      " />
+    </g>
+  </defs>
+
+  
+  <rect width="1000" height="750" fill="url(#bgGrad)" />
+
+  
+  <circle cx="872" cy="90" r="210" fill="#ffffff" fill-opacity="0.08" />
+  <circle cx="95" cy="718" r="205" fill="#ffffff" fill-opacity="0.06" />
+
+  
+  <g stroke="#b8d9ff" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13">
+    
+    <line x1="500" y1="295" x2="500" y2="195" />
+    
+    <line x1="500" y1="455" x2="500" y2="555" />
+    
+    <line x1="422" y1="337" x2="318" y2="285" />
+    
+    <line x1="422" y1="413" x2="318" y2="465" />
+    
+    <line x1="578" y1="337" x2="682" y2="285" />
+    
+    <line x1="578" y1="413" x2="682" y2="465" />
+  </g>
+
+  
+  <circle cx="500" cy="375" r="105" fill="#ffffff" fill-opacity="0.16" />
+
+  
+  <rect x="422" y="297" width="156" height="156" rx="40" fill="#ffffff" filter="url(#cardShadow)" />
+
+  
+  <use href="#techlinxLogo" transform="translate(425, 297) scale(0.15)" />
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="452" y="96" width="96" height="96" rx="25" fill="#ffffff" />
+    <circle cx="500" cy="144" r="17.5" fill="#1e78d6" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="219" y="212" width="96" height="96" rx="25" fill="#ffffff" />
+    <circle cx="267" cy="260" r="18" fill="none" stroke="#539bf5" stroke-width="8" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="219" y="442" width="96" height="96" rx="25" fill="#ffffff" />
+    <circle cx="267" cy="490" r="17.5" fill="#0d4a9e" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="452" y="558" width="96" height="96" rx="25" fill="#ffffff" />
+    <rect x="480" y="598" width="40" height="15" rx="7.5" fill="#1e78d6" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="685" y="212" width="96" height="96" rx="25" fill="#ffffff" />
+    <rect x="715" y="242" width="35" height="35" rx="8" fill="#0d4a9e" />
+  </g>
+
+  
+  <g filter="url(#cardShadow)">
+    <rect x="685" y="442" width="96" height="96" rx="25" fill="#ffffff" />
+    <polygon points="732.5,470 712,505 753,505" fill="#539bf5" />
+  </g>
+</svg>
