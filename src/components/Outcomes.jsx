@@ -2,9 +2,9 @@ import { Layers, Rocket, Settings, Users } from "lucide-react";
 
 const outcomes = [
   { icon: Rocket, line1: "Faster", line2: "Time-to-Hire" },
-  { icon: Users, line1: "Improved", line2: "Candidate Experience" },
-  { icon: Settings, line1: "Greater", line2: "Platform Adoption" },
-  { icon: Layers, line1: "Operational", line2: "Efficiency" },
+  { icon: Users, line1: "Enhanced", line2: "Candidate Experience" },
+  { icon: Settings, line1: "Improved", line2: "Platform Adoption" },
+  { icon: Layers, line1: "Greater", line2: "Operational Efficiency" },
 ];
 
 export default function Outcomes() {
