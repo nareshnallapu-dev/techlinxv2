@@ -28,8 +28,7 @@ export default function WhyTechlinx() {
             <span className="text-brand-600">A Long-Term HR Technology Partner.</span>
           </h2>
           <p className="mt-5 max-w-xl text-slate-600">
-            We combine platform expertise, hands-on engineering and operational ownership to
-            deliver measurable value across the entire HR technology lifecycle.
+            We combine deep platform expertise, engineering capabilities and delivery excellence to help enterprises transform, optimize and continuously evolve their HR technology ecosystem.
           </p>
 
           <ul className="mt-8 grid grid-cols-3 divide-x divide-slate-200">
@@ -44,9 +43,9 @@ export default function WhyTechlinx() {
 
         {/* Dashboard preview card (pure CSS mock) */}
         <div className="relative">
-          <div className="absolute -right-3 -top-3 h-24 w-40 rounded-3xl bg-brand-500/30 blur-xl" />
-          <div className="relative rounded-3xl bg-gradient-to-br from-slate-200 to-slate-100 p-4 shadow-float sm:p-6">
-            <div className="rounded-xl bg-white shadow-card">
+          <div className="absolute -right-3 -top-3 h-24 w-40 rounded-3xl bg-brand-500/30 blur-xl " />
+          <div className="relative rounded-3xl bg-gradient-to-br from-slate-200 to-slate-100 p-2 shadow-float sm:p-0 overflow-hidden">
+            {/* <div className="rounded-xl bg-white shadow-card">
               <div className="flex items-center gap-2 border-b border-slate-100 px-4 py-3">
                 <span className="h-2.5 w-2.5 rounded-full bg-red-300" />
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-300" />
@@ -85,7 +84,8 @@ export default function WhyTechlinx() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
+            <img src="/images/hr_technology_services_optimized.webp" alt="Solutions Image" />
           </div>
         </div>
       </div>

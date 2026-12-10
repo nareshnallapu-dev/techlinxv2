@@ -7,8 +7,8 @@ export default function Footer() {
         <LogoWhite light />
         <p>© {new Date().getFullYear()} Techlinx. All rights reserved.</p>
         <div className="flex gap-5">
-          <a href="#" className="hover:text-white">Privacy</a>
-          <a href="#" className="hover:text-white">Terms</a>
+          <a href="javascript:(void)" className="hover:text-white">Privacy</a>
+          <a href="javascript:(void)" className="hover:text-white">Terms</a>
         </div>
       </div>
     </footer>

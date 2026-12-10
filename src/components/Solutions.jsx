@@ -1,32 +1,33 @@
-import { ArrowRight, Layers, Network, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Layers, Network, ShieldCheck, Sparkles, Rotate3D } from "lucide-react";
 import PhenomMark from "./PhenomMark.jsx";
+
 
 const solutions = [
   {
-    icon: PhenomMark,
-    title: "Phenom Solutions",
-    text: "Implementation, optimization and lifecycle support.",
-    featured: true,
+    icon: Rotate3D,
+    title: "Implementation & transformation",
+    text: "Discovery, solution design, implementation, platform configuration, career site and CRM configurations.",
+    featured: false,
   },
   {
     icon: Layers,
     title: "Managed Services",
-    text: "Ongoing administration, support and platform optimization.",
+    text: "Platform administration, production support, enhancements, release support and hypercare.",
   },
   {
     icon: Network,
-    title: "Integrations",
-    text: "Connect Phenom with your HR technology ecosystem.",
+    title: "Integration engineering",
+    text: "ATS integrations, assessment and BGV vendor APIs, authentication, SSO, data flow management and technical troubleshooting.",
   },
   {
     icon: Sparkles,
-    title: "AI & Automation",
-    text: "Intelligent workflows to improve recruiter and candidate experiences.",
+    title: "Delivery Excellence & Quality Assurance",
+    text: "Program governance, milestone tracking, risk management, stakeholder coordination, functional and integration testing, automation, UAT and go-live readiness.",
   },
   {
     icon: ShieldCheck,
-    title: "QA & Engineering",
-    text: "Quality assurance and release validation for a reliable platform.",
+    title: "Optimization & innovation",
+    text: "Workflow optimization, process automation, experience enhancements and AI-driven solutions.",
   },
 ];
 

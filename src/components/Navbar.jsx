@@ -143,12 +143,12 @@ export default function Navbar({ onContact }) {
   };
 
   return (
-    <header className={`sticky top-0 z-40 border-b backdrop-blur transition-all duration-300 ${
+    <header className={`sm:px-6 px-4 lg:px-8 sticky top-0 z-40 border-b backdrop-blur transition-all duration-300 ${
         scrolled
           ? "border-slate-200 bg-white/90 shadow-md"
           : "border-slate-100 bg-white/95 shadow-none"
       }`}>
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between ">
         <Logo />
 
         <nav ref={navRef} className="hidden items-center gap-8 lg:flex" aria-label="Main">

@@ -10,7 +10,7 @@ export default function Hero({ onContact }) {
       {/* decorative glow */}
       <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-400/20 blur-3xl" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-0 lg:grid-cols-2 lg:px-0">
         <div>
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">
             HR Technology Consulting &amp; Services
@@ -36,8 +36,7 @@ export default function Hero({ onContact }) {
             </span>
           </h1>
           <p className="mt-7 max-w-lg text-base leading-relaxed text-brand-50 sm:text-lg">
-            We help enterprises implement, integrate, optimize and manage their HR
-            technology ecosystem — with deep expertise in Phenom.
+            We help enterprises transform, integrate, optimize and manage their HR technology ecosystems, backed by deep expertise in Phenom and enterprise HR technology platforms.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <button onClick={onContact} className="btn-primary">
@@ -50,14 +49,14 @@ export default function Hero({ onContact }) {
         </div>
 
         {/* Hero visual: drop your photo at public/images/hero.jpg */}
-        <div className="relative mx-auto w-full max-w-md lg:max-w-none">
+        <div className="relative mx-auto w-full max-w-lg lg:max-w-none">
           <div
-            className="relative aspect-[4/4.2] overflow-hidden rounded-[2.5rem] bg-brand-700/40 bg-cover bg-center shadow-float lg:rounded-bl-[6rem] lg:rounded-tl-[6rem]"
-            style={{ backgroundImage: "url('/images/heroImg.jpg')" }}
+            className="relative aspect-[4/4.2] overflow-hidden rounded-[2.5rem] bg-brand-700/40 bg-cover bg-top shadow-float lg:rounded-bl-[6rem] lg:rounded-tl-[6rem]"
+            style={{ backgroundImage: "url('/images/heroImg.webp')" }}
           >
             <div className="absolute inset-0 bg-gradient-to-t from-brand-900/40 to-transparent" />
           </div>
-          <div className="absolute left-2 top-4 flex items-center gap-3 rounded-xl border border-white/30 bg-brand-900/70 px-4 py-3 backdrop-blur sm:left-0 lg:-left-6">
+          {/* <div className="absolute left-2 top-4 flex items-center gap-3 rounded-xl border border-white/30 bg-brand-900/70 px-4 py-3 backdrop-blur sm:left-0 lg:-left-6">
             <PhenomMark className="h-7 w-7 text-brand-200" />
             <div className="text-sm font-medium leading-tight">
               Phenom
@@ -65,9 +64,10 @@ export default function Hero({ onContact }) {
               Specialist
             </div>
             <BadgeCheck className="h-5 w-5 text-white" />
-          </div>
+          </div> */}
         </div>
       </div>
     </section>
   );
 }
+
