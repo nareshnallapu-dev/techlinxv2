@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { CheckCircle2, Loader2, X } from "lucide-react";
 import { submitContact } from "../lib/api.js";
 
-const empty = { name: "", email: "", company: "", interest: "Phenom Solutions", message: "" };
+const empty = { name: "", email: "", mobile: "", interest: "Phenom Solutions", message: "", botcheck: false };
 const interests = [
   "Phenom Solutions",
   "Managed Services",
@@ -87,24 +87,34 @@ export default function ContactModal({ open, onClose }) {
           </div>
         ) : (
           <form onSubmit={onSubmit} className="mt-6 space-y-4">
+            {/* Honeypot for spam bots: hidden from people, never tick it */}
+            <input
+              type="checkbox"
+              name="botcheck"
+              className="hidden"
+              tabIndex={-1}
+              autoComplete="off"
+              checked={form.botcheck}
+              onChange={(e) => setForm({ ...form, botcheck: e.target.checked })}
+            />
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-medium">
-                Full name
+                Full Name
                 <input name="name" required value={form.name} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
-                Work email
+                Work Email
                 <input name="email" type="email" required value={form.email} onChange={update} className={field} />
               </label>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-medium">
-                Company
-                <input name="company" value={form.company} onChange={update} className={field} />
+                Phone Number
+                <input name="mobile" value={form.mobile} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
                 I'm interested in
-                <select name="interest" value={form.interest} onChange={update} className={field}>
+                <select name="interested_in" value={form.interest} onChange={update} className={field}>
                   {interests.map((i) => (
                     <option key={i}>{i}</option>
                   ))}
