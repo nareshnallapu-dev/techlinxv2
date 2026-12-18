@@ -275,7 +275,7 @@ export default function EnterpriseIntegrations({ onContact }) {
         </div>
       </section>
 
-      <CTA onContact={onContact} />
+      {/* <CTA onContact={onContact} /> */}
     </>
   );
 }

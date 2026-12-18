@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 
 export default function CTA({ onContact }) {
   return (
-    <section className="relative overflow-hidden rounded-t-[2.5rem] bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 px-4 py-16 text-center text-white sm:px-6">
+    <section className="relative overflow-hidden rounded-t-[1rem] bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 px-4 py-16 text-center text-white sm:px-6">
       <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full bg-brand-400/20 blur-3xl" />
       <div className="relative mx-auto max-w-3xl">
         <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">

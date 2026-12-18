@@ -269,7 +269,7 @@ export default function AiAutomation({ onContact }) {
         </div>
       </section>
 
-      <CTA onContact={onContact} />
+      {/* <CTA onContact={onContact} /> */}
     </>
   );
 }

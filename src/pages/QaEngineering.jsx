@@ -311,7 +311,7 @@ export default function QaEngineering({ onContact }) {
         </div>
       </section>
 
-      <CTA onContact={onContact} />
+      {/* <CTA onContact={onContact} /> */}
     </>
   );
 }

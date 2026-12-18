@@ -11,9 +11,10 @@ export default function Home({ onContact }) {
       <Hero onContact={onContact} />
       <Stats />
       <Solutions />
+      <CTA onContact={onContact} />
       <WhyTechlinx />
       <Outcomes />
-      <CTA onContact={onContact} />
+
     </>
   );
 }
