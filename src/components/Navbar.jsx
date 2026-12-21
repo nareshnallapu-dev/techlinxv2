@@ -8,11 +8,11 @@ const links = [
     label: "Solutions",
     href: "#solutions",
     children: [
-      { label: "Phenom Solutions", desc: "End-to-end HR technology at enterprise scale", href: "/solutions/enterprise-solutions" },
-      { label: "HR technology Consulting", desc: "Connect your HR tech ecosystem", href: "javascript:(void)" },
-      { label: "Enterprise Integrations", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
+      { label: "Implementation & Transformation", desc: "End-to-end HR technology at enterprise scale", href: "/solutions/enterprise-solutions" },
+      // { label: "HR technology Consulting", desc: "Connect your HR tech ecosystem", href: "javascript:(void)" },
+      { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
       { label: "AI & Automation", desc: "Phenom AI and HR process automation", href: "/solutions/ai-automation" },
-      { label: "QA & Engineering", desc: "Testing and release assurance for HR technology", href: "/solutions/qa-engineering" },
+      { label: "Delivery Excellence & Quality Assurance", desc: "Testing and release assurance for HR technology", href: "/solutions/qa-engineering" },
     ],
   },
   {
@@ -20,21 +20,21 @@ const links = [
     href: "#solutions",
     children: [
       { label: "Phenom Admin Services", desc: "Day-to-day configuration & admin", href: "javascript:(void)" },
-      { label: "Application Support", desc: "Ongoing issue resolution", href: "javascript:(void)" },
-      { label: "Platform Optimization", desc: "Continuous platform improvement", href: "javascript:(void)" },
+      // { label: "Application Support", desc: "Ongoing issue resolution", href: "javascript:(void)" },
+      // { label: "Platform Optimization", desc: "Continuous platform improvement", href: "javascript:(void)" },
     ],
   },
-  {
-    label: "Resources",
-    href: "#outcomes",
-    children: [
-      { label: "Case Studies", desc: "Project stories with verified outcomes", href: "/resources/case-studies" },
-      { label: "Insights and Articles", desc: "Practical HR technology perspectives", href: "/resources/insights" },
-      { label: "FAQs", desc: "Best practices & playbooks", href: "/resources/faqs" },
-    ],
-  },
-  { label: "About Us", href: "/about" },
-  { label: "Careers", href: "javascript:(void)" },
+  // {
+  //   label: "Resources",
+  //   href: "#outcomes",
+  //   children: [
+  //     { label: "Case Studies", desc: "Project stories with verified outcomes", href: "/resources/case-studies" },
+  //     { label: "Insights and Articles", desc: "Practical HR technology perspectives", href: "/resources/insights" },
+  //     { label: "FAQs", desc: "Best practices & playbooks", href: "/resources/faqs" },
+  //   ],
+  // },
+  // { label: "About Us", href: "/about" },
+  // { label: "Careers", href: "javascript:(void)" },
 ];
 
 export function Logo({ light = false }) {

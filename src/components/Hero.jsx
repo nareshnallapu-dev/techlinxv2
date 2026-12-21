@@ -51,8 +51,8 @@ export default function Hero({ onContact }) {
         {/* Hero visual: drop your photo at public/images/hero.jpg */}
         <div className="relative mx-auto w-full max-w-lg lg:max-w-none">
           <div
-            className="relative aspect-[4/4.2] overflow-hidden rounded-[2.5rem] bg-brand-700/40 bg-cover bg-top shadow-float lg:rounded-bl-[6rem] lg:rounded-tl-[6rem]"
-            style={{ backgroundImage: "url('/images/heroImg.webp')" }}
+            className="relative aspect-[4/4.2] overflow-hidden rounded-[2.5rem] bg-brand-700/40 bg-cover bg-center shadow-float lg:rounded-bl-[6rem] lg:rounded-tl-[6rem]"
+            style={{ backgroundImage: "url('/images/heroImage.png')" }}
           >
             <div className="absolute inset-0 bg-gradient-to-t from-brand-900/40 to-transparent" />
           </div>
