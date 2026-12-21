@@ -40,7 +40,7 @@ const links = [
 export function Logo({ light = false }) {
   return (
     <a href="/" className="flex items-center" aria-label="Techlinx home">
-      <img className="w-40" src="/images/tlx-logo.svg" alt="Company Logo" srcset="" />
+      <img className="w-40" src="/images/tlx-logo5.svg" alt="Company Logo" srcset="" />
       {/* <span
         className={`text-[28px] font-extrabold italic tracking-tight ${
           light ? "text-white" : "text-brand-700"
@@ -54,7 +54,7 @@ export function Logo({ light = false }) {
 export function LogoWhite({ light = false }) {
   return (
     <a href="/" className="flex items-center" aria-label="Techlinx home">
-      <img className="w-40" src="/images/tlx-white-logo.svg" alt="Company Logo" srcset="" />
+      <img className="w-40" src="/images/tlx-logo-white.png" alt="Company Logo" srcset="" />
     </a>
   );
 }

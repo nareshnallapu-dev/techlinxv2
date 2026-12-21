@@ -6,13 +6,13 @@ import ContactModal from "./components/ContactModal.jsx";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import EnterpriseSolutions from "./pages/EnterpriseSolutions.jsx";
-import Faqs from "./pages/Faqs.jsx";
 import EnterpriseIntegrations from "./pages/EnterpriseIntegrations.jsx";
 import AiAutomation from "./pages/AiAutomation.jsx";
 import QaEngineering from "./pages/QaEngineering.jsx";
 import CaseStudies from "./pages/CaseStudies.jsx";
 import Insights from "./pages/Insights.jsx";
 import InsightArticle from "./pages/InsightArticle.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
 // Scrolls to the #hash target on navigation, or to the top for a new page.
 function ScrollToHash() {
@@ -47,10 +47,6 @@ export default function App() {
             element={<EnterpriseSolutions onContact={openContact} />}
           />
           <Route
-            path="/resources/faqs"
-            element={<Faqs onContact={openContact} />}
-          />
-          <Route
             path="/solutions/enterprise-integrations"
             element={<EnterpriseIntegrations onContact={openContact} />}
           />
@@ -74,8 +70,7 @@ export default function App() {
             path="/resources/insights/:slug"
             element={<InsightArticle onContact={openContact} />}
           />
-
-          <Route path="*" element={<Home onContact={openContact} />} />
+          <Route path="*" element={<NotFound onContact={openContact} />} />
         </Routes>
       </main>
       <Footer />

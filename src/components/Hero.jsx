@@ -10,7 +10,7 @@ export default function Hero({ onContact }) {
       {/* decorative glow */}
       <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-400/20 blur-3xl" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-0 lg:grid-cols-2 lg:px-0">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-4 lg:grid-cols-2 lg:px-4">
         <div>
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">
             HR Technology Consulting &amp; Services
