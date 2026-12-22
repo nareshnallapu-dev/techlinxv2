@@ -14,15 +14,15 @@ export const hero = {
 // real logos you have permission to show (SVG or PNG, transparent background,
 // roughly 160x64), or edit this list to point at your own filenames.
 export const clients = [
-  { name: "Client 1", logo: "https://www.techlinx.ai/partnerlogos/cadila.svg" },
-  { name: "Client 2", logo: "https://www.techlinx.ai/partnerlogos/capstone.webp" },
-  { name: "Client 3", logo: "https://www.techlinx.ai/partnerlogos/idfc.webp" },
-  { name: "Client 4", logo: "https://www.techlinx.ai/partnerlogos/lineage.png" },
-  { name: "Client 5", logo: "https://www.techlinx.ai/partnerlogos/mvw.png" },
-  { name: "Client 6", logo: "https://www.techlinx.ai/partnerlogos/quest_global.svg" },
-  { name: "Client 6", logo: "https://www.techlinx.ai/partnerlogos/technet.svg" },
-  { name: "Client 6", logo: "https://www.techlinx.ai/partnerlogos/tessolve.svg" },
-  { name: "Client 6", logo: "https://www.techlinx.ai/partnerlogos/xoriant.webp" },
+  { name: "Client 1", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/cadila.svg" },
+  { name: "Client 2", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/capstone.webp" },
+  { name: "Client 3", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/idfc.webp" },
+  { name: "Client 4", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/lineage.png" },
+  { name: "Client 5", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/mvw.png" },
+  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/quest_global.svg" },
+  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/technet.svg" },
+  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/tessolve.svg" },
+  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/xoriant.webp" },
 ];
 
 export const problems = [

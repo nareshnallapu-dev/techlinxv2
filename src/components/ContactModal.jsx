@@ -100,17 +100,17 @@ export default function ContactModal({ open, onClose }) {
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-medium">
                 Full Name
-                <input name="name" required value={form.name} onChange={update} className={field} />
+                <input name="name" placeholder="Enter your name" required value={form.name} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
                 Work Email
-                <input name="email" type="email" required value={form.email} onChange={update} className={field} />
+                <input name="email" placeholder="Enter your email" type="email" required value={form.email} onChange={update} className={field} />
               </label>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-medium">
                 Phone Number
-                <input name="mobile" value={form.mobile} onChange={update} className={field} />
+                <input name="mobile" placeholder="Enter your phone number" value={form.mobile} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
                 I'm interested in
@@ -123,7 +123,7 @@ export default function ContactModal({ open, onClose }) {
             </div>
             <label className="block text-sm font-medium">
               Message
-              <textarea name="message" rows={4} required value={form.message} onChange={update} className={field} />
+              <textarea name="message" placeholder="Share your experience (max 500 characters)..." rows={4} required value={form.message} onChange={update} className={field} />
             </label>
 
             {status === "error" && (
