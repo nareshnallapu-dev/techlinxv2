@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -109,6 +110,13 @@ function TestTypeTable() {
 }
 
 export default function QaEngineering({ onContact }) {
+  useEffect(() => {
+    const prev = document.title;
+    document.title = "QA Engineering | Techlinx";
+    return () => {
+      document.title = prev;
+    };
+  }, []);
   return (
     <>
       {/* Hero */}
@@ -124,11 +132,11 @@ export default function QaEngineering({ onContact }) {
             <span className="text-white">QA &amp; Engineering</span>
           </nav>
 
-          <div className="mt-8 grid items-center gap-12 lg:grid-cols-2">
+          <div className="mt-8 grid items-center gap-12 lg:grid-cols-1 max-w-5xl">
             <div>
               <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">{hero.eyebrow}</p>
               <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">{hero.title}</h1>
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
+              <p className="mt-6 max-w-4xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <button onClick={onContact} className="btn-primary">
                   Talk to a QA Expert <ArrowRight className="h-4 w-4" />
@@ -136,7 +144,7 @@ export default function QaEngineering({ onContact }) {
                 <a href="#release-assurance" className="btn-outline">See Release Assurance</a>
               </div>
             </div>
-            <div className="relative mx-auto w-full max-w-lg">
+            <div className="relative mx-auto hidden w-full max-w-lg">
               <img
                 src="/images/solutions/qa.svg"
                 alt="Illustration of a test checklist with passed checks and a shield"

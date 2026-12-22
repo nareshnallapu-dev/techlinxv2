@@ -10,16 +10,17 @@ const links = [
     children: [
       { label: "Implementation & Transformation", desc: "End-to-end HR technology at enterprise scale", href: "/solutions/enterprise-solutions" },
       // { label: "HR technology Consulting", desc: "Connect your HR tech ecosystem", href: "javascript:(void)" },
-      { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
+      // { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
       { label: "AI & Automation", desc: "Phenom AI and HR process automation", href: "/solutions/ai-automation" },
       { label: "Delivery Excellence & Quality Assurance", desc: "Testing and release assurance for HR technology", href: "/solutions/qa-engineering" },
     ],
   },
+  { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
   {
     label: "Managed Services",
     href: "#solutions",
     children: [
-      { label: "Phenom Admin Services", desc: "Day-to-day configuration & admin", href: "javascript:(void)" },
+      { label: "Phenom Admin Services", desc: "Dedicated admin team, day-to-day ownership", href: "/managed-services/admin-services"},
       // { label: "Application Support", desc: "Ongoing issue resolution", href: "javascript:(void)" },
       // { label: "Platform Optimization", desc: "Continuous platform improvement", href: "javascript:(void)" },
     ],

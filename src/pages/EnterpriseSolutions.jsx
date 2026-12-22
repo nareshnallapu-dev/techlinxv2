@@ -335,6 +335,13 @@ function ClientStrip() {
 
 /* ───────── Page ───────── */
 export default function EnterpriseSolutions({ onContact }) {
+  useEffect(() => {
+    const prev = document.title;
+    document.title = "Enterprise HR Technology Solutions | Techlinx";
+    return () => {
+      document.title = prev;
+    };
+  }, []);
   return (
     <>
       {/* Hero */}
@@ -350,7 +357,7 @@ export default function EnterpriseSolutions({ onContact }) {
             <span className="text-white">Enterprise Solutions</span>
           </nav>
 
-          <div className="mt-8 grid items-center gap-12 lg:grid-cols-2 px-4 sm:px-6 lg:px-8">
+          <div className="mt-8 grid items-center gap-12 lg:grid-cols-1 max-w-5xl px-4 sm:px-6 lg:px-8">
             <div>
               <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">
                 {hero.eyebrow}
@@ -358,7 +365,7 @@ export default function EnterpriseSolutions({ onContact }) {
               <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
                 {hero.title}
               </h1>
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
+              <p className="mt-6 max-w-4xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <button onClick={onContact} className="btn-primary">
                   Get Started Now <ArrowRight className="h-4 w-4" />
@@ -368,7 +375,7 @@ export default function EnterpriseSolutions({ onContact }) {
             </div>
 
             {/* Decorative platform mock */}
-            <div className="relative mx-auto hidden w-full max-w-md lg:block">
+            <div className="relative mx-auto hidden w-full max-w-md lg:hidden">
               <div className="rounded-3xl border border-white/20 bg-white/10 p-6 shadow-float backdrop-blur">
                 <div className="flex items-center gap-3">
                   <TechlinxMark className="h-8 w-8 text-brand-200" />
@@ -585,7 +592,7 @@ export default function EnterpriseSolutions({ onContact }) {
       </section> */}
 
       {/* Contact */}
-      <section id="contact" className={`${section} scroll-mt-16 bg-gradient-to-b from-brand-50 to-white`}>
+      {/* <section id="contact" className={`${section} scroll-mt-16 bg-gradient-to-b from-brand-50 to-white`}>
         <div className={container}>
           <SectionHeading eyebrow="Contact Us" title="Let's talk about your HR technology" />
           <div className="mt-12 grid gap-5 md:grid-cols-3">
@@ -611,7 +618,7 @@ export default function EnterpriseSolutions({ onContact }) {
             </button>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* <Newsletter /> */}
     </>

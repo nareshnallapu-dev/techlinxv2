@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
   Activity,
@@ -115,6 +116,13 @@ function ServiceTable() {
 }
 
 export default function EnterpriseIntegrations({ onContact }) {
+  useEffect(() => {
+    const prev = document.title;
+    document.title = "Enterprise HR Technology Solutions | Techlinx";
+    return () => {
+      document.title = prev;
+    };
+  }, []);
   return (
     <>
       {/* Hero */}
@@ -130,7 +138,7 @@ export default function EnterpriseIntegrations({ onContact }) {
             <span className="text-white">Enterprise Integrations</span>
           </nav>
 
-          <div className="mt-8 grid items-center gap-12 lg:grid-cols-2">
+          <div className="mt-8 grid items-center gap-12 lg:grid-cols-1 max-w-5xl">
             <div>
               <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">
                 {hero.eyebrow}
@@ -138,7 +146,7 @@ export default function EnterpriseIntegrations({ onContact }) {
               <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
                 {hero.title}
               </h1>
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
+              <p className="mt-6 max-w-4xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <button onClick={onContact} className="btn-primary">
                   Talk to an Integration Expert <ArrowRight className="h-4 w-4" />
@@ -147,7 +155,7 @@ export default function EnterpriseIntegrations({ onContact }) {
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-lg">
+            <div className="relative hidden mx-auto w-full max-w-lg">
               <img
                 src="/images/solutions/integrationsImg.svg"
                 alt="Illustration of systems connected through a central integration hub"

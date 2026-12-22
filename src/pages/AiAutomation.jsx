@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
   AlertTriangle,
@@ -61,6 +62,13 @@ function SectionHeading({ eyebrow, title, text }) {
 }
 
 export default function AiAutomation({ onContact }) {
+  useEffect(() => {
+    const prev = document.title;
+    document.title = "AI & Automation | Techlinx";
+    return () => {
+      document.title = prev;
+    };
+  }, []);
   return (
     <>
       {/* Hero */}

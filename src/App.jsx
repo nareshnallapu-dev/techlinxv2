@@ -12,6 +12,7 @@ import QaEngineering from "./pages/QaEngineering.jsx";
 import CaseStudies from "./pages/CaseStudies.jsx";
 import Insights from "./pages/Insights.jsx";
 import InsightArticle from "./pages/InsightArticle.jsx";
+import AdminServices from "./pages/AdminServices.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 // Scrolls to the #hash target on navigation, or to the top for a new page.
@@ -69,6 +70,10 @@ export default function App() {
           <Route
             path="/resources/insights/:slug"
             element={<InsightArticle onContact={openContact} />}
+          />
+          <Route
+            path="/managed-services/admin-services"
+            element={<AdminServices onContact={openContact} />}
           />
           <Route path="*" element={<NotFound onContact={openContact} />} />
         </Routes>

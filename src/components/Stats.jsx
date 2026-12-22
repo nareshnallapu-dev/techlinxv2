@@ -1,7 +1,7 @@
 import { CalendarDays, Globe, Users } from "lucide-react";
 
 const stats = [
-  { icon: CalendarDays, value: "12+", tagline: "Years of Experience", label: "Deep expertise in Phenom and HR technology" },
+  { icon: CalendarDays, value: "12+", tagline: "Years of Experience", label: "Deep expertise across the HR technology ecosystem." },
   { icon: Users, value: "200+", tagline: "Projects Delivered", label: "Enterprise implementations and transformations" },
   { icon: Globe, value: "Global Presence", tagline: "", label: "Delivery capabilities across international markets" },
 ];
