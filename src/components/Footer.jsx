@@ -1,8 +1,8 @@
+import { Link } from "react-router-dom";
 import { Mail, MapPin } from "lucide-react";
 import { LogoWhite } from "./Navbar.jsx";
 import LinkedInFollow from "./LinkedInFollow.jsx";
 import { site } from "../data/site.js";
-import {Link} from "react-router-dom"
 
 // LinkedIn "in" square mark (inline so it needs no extra package)
 function LinkedInMark({ className = "" }) {
@@ -39,7 +39,35 @@ function FollowButton() {
   );
 }
 
-export default function Footer() {
+const columns = [
+  {
+    title: "Company",
+    links: [
+      { label: "About Us", href: "/about" },
+      { label: "Our Approach", href: "/about#approach" },
+      { label: "Integration Engineering", href: "/solutions/enterprise-integrations" },
+      { label: "Contact", action: "contact" },
+    ],
+  },
+  {
+    title: "Solutions",
+    links: [
+      { label: "Implementation & Transformation", href: "/solutions/enterprise-solutions" },
+      { label: "AI & Automation", href: "/solutions/ai-automation" },
+      { label: "Delivery Excellence & Quality Assurance", href: "/solutions/qa-engineering" },
+    ],
+  },
+  {
+    title: "Services",
+    links: [
+      { label: "HR Technology", href: "/#solutions" },
+      { label: "Phenom Admin Services", href: "/managed-services/admin-services" },
+      { label: "Collaborative HR Tech Services", href: "/managed-services/collaborative-managed-services" },
+    ],
+  },
+];
+
+export default function Footer({ onContact }) {
   return (
     <footer>
       {/* Partner strip: LinkedIn follow (left) and Phenom certified partner (right) */}
@@ -50,66 +78,91 @@ export default function Footer() {
             counter="bottom"
             fallback={<FollowButton />}
           />
-          <Link target="_blank" to={site.phenomPartner.location}>
-            <img
-              src={site.phenomPartner.logo}
-              alt={site.phenomPartner.alt}
-              href={site.phenomPartner.location}
-              className="h-12 w-auto sm:h-14"
-              draggable="false"
-            />
-          </Link>
+          <Link to={"https://www.phenom.com/marketplace/partners/techlinx"} target="_blank">
+          <img
+            src={site.phenomPartner.logo}
+            alt={site.phenomPartner.alt}
+            className="h-12 w-auto sm:h-14"
+            draggable="false"
+          /></Link>
         </div>
       </div>
+
       {/* Main footer */}
       <div className="bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 px-4 pb-6 pt-12 text-sm text-brand-200 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className="flex items-start justify-between gap-6">
-            <div className="flex min-w-0 flex-1 flex-col gap-6 md:flex-row md:gap-10">
-              {/* Logo + about */}
-              <div className="max-w-md">
-                <LogoWhite light />
-                <p className="mt-4 leading-relaxed text-brand-100">{site.about}</p>
-              </div>
+          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+            {/* Brand + about */}
+            <div className="sm:col-span-2 lg:col-span-4">
+              <LogoWhite light />
+              <p className="mt-4 max-w-sm leading-relaxed text-brand-200">{site.about}</p>
+            </div>
 
-              {/* Address + email, beside the logo and about */}
-              <ul className="space-y-2.5 md:border-l md:border-white/15 md:pl-10">
+            {/* Link columns */}
+            {columns.map((col) => (
+              <nav key={col.title} aria-label={col.title} className="lg:col-span-2">
+                <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white">{col.title}</h3>
+                <ul className="mt-4 space-y-2.5">
+                  {col.links.map((l) => (
+                    <li key={l.label}>
+                      {l.action === "contact" ? (
+                        <button type="button" onClick={onContact} className="text-left transition hover:text-white">
+                          {l.label}
+                        </button>
+                      ) : (
+                        <Link to={l.href} className="transition hover:text-white">{l.label}</Link>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ))}
+
+            {/* Connect */}
+            <div className="sm:col-span-2 lg:col-span-2">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white">Connect</h3>
+              <ul className="mt-4 space-y-3">
+                <li className="flex items-center gap-3">
+                  <Mail className="h-4 w-4 shrink-0 text-brand-300" />
+                  <a href={`mailto:${site.email}`} className="break-all font-medium text-brand-100 transition hover:text-white">
+                    {site.email}
+                  </a>
+                </li>
+                {/* <li className="flex items-center gap-3">
+                  <LinkedInMark className="h-4 w-4 shrink-0 text-brand-300" />
+                  <a href={site.linkedin.url} target="_blank" rel="noopener noreferrer" className="text-brand-100 transition hover:text-white">
+                    LinkedIn
+                  </a>
+                </li> */}
                 <li className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="max-w-sm leading-relaxed text-brand-100 transition hover:text-white"
+                    className="leading-relaxed text-brand-100 transition hover:text-white"
                   >
                     {site.address}
                   </a>
                 </li>
-                <li className="flex items-center gap-3">
-                  <Mail className="h-4 w-4 shrink-0 text-brand-300" />
-                  <a href={`mailto:${site.email}`} className="font-medium text-brand-100 transition hover:text-white">
-                    {site.email}
-                  </a>
-                </li>
               </ul>
             </div>
+          </div>
 
+          <div className="mt-10 grid items-center gap-4 border-t border-white/10 pt-6 text-center sm:grid-cols-3">
+            <p className="sm:text-left">© {new Date().getFullYear()} Techlinx IT Services Pvt Ltd. All rights reserved.</p>
             <a
               href={site.linkedin.url}
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${site.name} on LinkedIn`}
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white hover:text-[#0a66c2]"
+              className="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white hover:text-[#0a66c2] sm:order-none"
             >
-              <LinkedInMark className="h-5 w-5" />
+              <LinkedInMark className="h-4 w-4" />
             </a>
-          </div>
-
-          <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row">
-            <p>© {new Date().getFullYear()} TechLinx IT Services pvt ltd. All rights reserved.</p>
-            <div className="flex gap-5">
-              <a href="javascript:void(0)" className="hover:text-white">Privacy</a>
-              <a href="javascript:void(0)" className="hover:text-white">Terms</a>
+            <div className="flex items-center justify-center gap-5 sm:justify-end">
+              <Link to="/privacy-policy" className="hover:text-white">Privacy</Link>
+              <Link to="/terms-of-use" className="hover:text-white">Terms</Link>
             </div>
           </div>
         </div>

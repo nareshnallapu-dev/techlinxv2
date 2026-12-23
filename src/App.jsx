@@ -4,15 +4,18 @@ import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import ContactModal from "./components/ContactModal.jsx";
 import Home from "./pages/Home.jsx";
-import About from "./pages/About.jsx";
-import EnterpriseSolutions from "./pages/EnterpriseSolutions.jsx";
-import EnterpriseIntegrations from "./pages/EnterpriseIntegrations.jsx";
-import AiAutomation from "./pages/AiAutomation.jsx";
-import QaEngineering from "./pages/QaEngineering.jsx";
+import About from "./pages/AboutUs.jsx";
+import EnterpriseSolutions from "./pages/EnterpriseSolutions_.jsx";
+import EnterpriseIntegrations from "./pages/IntegrationEngineering.jsx";
+import AiAutomation from "./pages/AiAutomation_.jsx";
+import QaEngineering from "./pages/DeliveryExcellence.jsx";
 import CaseStudies from "./pages/CaseStudies.jsx";
 import Insights from "./pages/Insights.jsx";
 import InsightArticle from "./pages/InsightArticle.jsx";
+import ManagedServices from "./pages/CollaborativeManagedServices.jsx";
 import AdminServices from "./pages/AdminServices.jsx";
+import PrivacyPolicy from "./pages/PrivacyPolicy.jsx";
+import TermsOfUse from "./pages/TermsOfUse.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 // Scrolls to the #hash target on navigation, or to the top for a new page.
@@ -71,14 +74,17 @@ export default function App() {
             path="/resources/insights/:slug"
             element={<InsightArticle onContact={openContact} />}
           />
+          <Route path="/managed-services/collaborative-managed-services" element={<ManagedServices onContact={openContact} />} />
           <Route
             path="/managed-services/admin-services"
             element={<AdminServices onContact={openContact} />}
           />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-use" element={<TermsOfUse />} />
           <Route path="*" element={<NotFound onContact={openContact} />} />
         </Routes>
       </main>
-      <Footer />
+      <Footer onContact={openContact} />
       <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />
     </div>
   );

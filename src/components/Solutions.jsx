@@ -5,28 +5,28 @@ import PhenomMark from "./PhenomMark.jsx";
 const solutions = [
   {
     icon: Rotate3D,
-    title: "Implementation & transformation",
-    text: "Discovery, solution design, implementation, platform configuration, career site and CRM configurations.",
+    title: "Implementation & Transformation",
+    text: "HR technology consulting, solution design, platform implementation, configuration and enterprise transformation",
     featured: false,
   },
   {
     icon: Layers,
     title: "Managed Services",
-    text: "Platform administration, production support, enhancements, release support and hypercare.",
+    text: "Platform administration, production support, enhancements, release management and ongoing operational support.",
   },
   {
     icon: Network,
-    title: "Integration engineering",
-    text: "ATS integrations, assessment and BGV vendor APIs, authentication, SSO, data flow management and technical troubleshooting.",
+    title: "Integration Engineering",
+    text: "Enterprise API integrations, ATS, assessment and background verification connectivity, authentication and data orchestration.",
   },
   {
     icon: Sparkles,
     title: "Delivery Excellence & Quality Assurance",
-    text: "Program governance, milestone tracking, risk management, stakeholder coordination, functional and integration testing, automation, UAT and go-live readiness.",
+    text: "Project governance, risk management, functional and integration testing, automation, UAT and go-live readiness.",
   },
   {
     icon: ShieldCheck,
-    title: "Optimization & innovation",
+    title: "Optimization & Innovation",
     text: "Workflow optimization, process automation, experience enhancements and AI-driven solutions.",
   },
 ];

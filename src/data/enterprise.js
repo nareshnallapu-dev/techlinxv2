@@ -19,10 +19,10 @@ export const clients = [
   { name: "Client 3", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/idfc.webp" },
   { name: "Client 4", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/lineage.png" },
   { name: "Client 5", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/mvw.png" },
-  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/quest_global.svg" },
-  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/technet.svg" },
-  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/tessolve.svg" },
-  { name: "Client 6", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/xoriant.webp" },
+  { name: "Client 7", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/quest_global.svg" },
+  { name: "Client 8", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/technet.svg" },
+  { name: "Client 9", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/tessolve.svg" },
+  { name: "Client 10", logo: "https://m5zx0pfcd8hrax5s.public.blob.vercel-storage.com/partnerlogos/xoriant.webp" },
 ];
 
 export const problems = [

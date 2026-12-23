@@ -4,9 +4,9 @@ import { submitContact } from "../lib/api.js";
 
 const empty = { name: "", email: "", mobile: "", interest: "Phenom Solutions", message: "", botcheck: false };
 const interests = [
-  "Phenom Solutions",
+  "Implementation & Transformation",
   "Managed Services",
-  "Integrations",
+  "Integration Engineering",
   "AI & Automation",
   "QA & Engineering",
   "Other",

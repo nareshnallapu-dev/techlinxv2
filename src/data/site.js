@@ -3,7 +3,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const site = {
-  name: "Techlinx",
+  name: "Techlinx IT Services pvt ltd.",
 
   // Short company description shown under the logo in the footer.
   about:

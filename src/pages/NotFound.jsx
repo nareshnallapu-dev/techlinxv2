@@ -7,9 +7,9 @@ const links = [
   { label: "Enterprise Solutions", href: "/solutions/enterprise-solutions", desc: "Phenom implementation and rollout" },
   { label: "Enterprise Integrations", href: "/solutions/enterprise-integrations", desc: "Connect your HR technology ecosystem" },
   { label: "AI & Automation", href: "/solutions/ai-automation", desc: "Intelligent HR workflows" },
-  { label: "QA & Engineering", href: "/solutions/qa-engineering", desc: "Release assurance and testing" },
-  { label: "Case Studies", href: "/resources/case-studies", desc: "Project stories" },
-  { label: "Insights & Articles", href: "/resources/insights", desc: "Practical HR technology guidance" },
+  { label: "Delivery Excellence & Quality Engineering", href: "/solutions/qa-engineering", desc: "Release assurance and testing" },
+  { label: "Phenom Admin Services", href: "/managed-services/admin-services", desc: "Project stories" },
+  { label: "Collaborative HR Technology Services", href: "/managed-services/collaborative-managed-services", desc: "Practical HR technology guidance" },
 ];
 
 export default function NotFound({ onContact }) {
