@@ -4,7 +4,8 @@
 
 export const hero = {
   eyebrow: "Delivery Excellence & Quality Engineering",
-  title: "Delivering with Confidence. Engineering for Quality.",
+  title: "Delivering with Confidence.",
+  titleAccent: "Engineering for Quality.",
   text: "Successful technology transformation takes more than implementation. Techlinx brings delivery governance, quality engineering and practical project leadership together to help enterprises deliver with clarity, reduce risk and release with confidence.",
   primary: "Discuss Your Delivery Needs",
   secondary: "Explore our capabilities",

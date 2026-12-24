@@ -5,11 +5,12 @@ import { submitContact } from "../lib/api.js";
 const empty = { name: "", email: "", mobile: "", interest: "Phenom Solutions", message: "", botcheck: false };
 const interests = [
   "Implementation & Transformation",
-  "Managed Services",
   "Integration Engineering",
+  "Collaborative Managed Services",
+  "Delivery Excellence & Quality Engineering",
   "AI & Automation",
-  "QA & Engineering",
-  "Other",
+  "HR Technology Consulting",
+  "Other/Not Sure Yet",
 ];
 
 export default function ContactModal({ open, onClose }) {
@@ -99,11 +100,11 @@ export default function ContactModal({ open, onClose }) {
             />
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-medium">
-                Full Name
+                Full Name *
                 <input name="name" placeholder="Enter your name" required value={form.name} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
-                Work Email
+                Work Email *
                 <input name="email" placeholder="Enter your email" type="email" required value={form.email} onChange={update} className={field} />
               </label>
             </div>
@@ -113,7 +114,13 @@ export default function ContactModal({ open, onClose }) {
                 <input name="mobile" placeholder="Enter your phone number" value={form.mobile} onChange={update} className={field} />
               </label>
               <label className="text-sm font-medium">
-                I'm interested in
+                Company Name *
+                <input name="company" placeholder="Enter your company name" required value={form.name} onChange={update} className={field} />
+              </label>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-1">
+              <label className="text-sm font-medium">
+                I'm interested in *
                 <select name="interested_in" value={form.interest} onChange={update} className={field}>
                   {interests.map((i) => (
                     <option key={i}>{i}</option>
@@ -122,8 +129,8 @@ export default function ContactModal({ open, onClose }) {
               </label>
             </div>
             <label className="block text-sm font-medium">
-              Message
-              <textarea name="message" placeholder="Share your experience (max 500 characters)..." rows={4} required value={form.message} onChange={update} className={field} />
+              Tell us about your project *
+              <textarea name="message" placeholder="Share your requirements, challenges or platforms..." rows={4} required value={form.message} onChange={update} className={field} />
             </label>
 
             {status === "error" && (
@@ -135,10 +142,10 @@ export default function ContactModal({ open, onClose }) {
             <button type="submit" disabled={status === "loading"} className="btn-solid w-full disabled:opacity-60">
               {status === "loading" ? (
                 <>
-                  <Loader2 className="h-4 w-4 animate-spin" /> Sending…
+                  <Loader2 className="h-4 w-4 animate-spin" /> Submitting…
                 </>
               ) : (
-                "Send Message"
+                "Submit Enquiry"
               )}
             </button>
           </form>

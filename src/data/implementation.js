@@ -4,7 +4,8 @@
 
 export const hero = {
   eyebrow: "HR Technology Consulting & Services",
-  title: "Enterprise HR Technology Implementation & Transformation",
+  title: "Enterprise HR Technology Implementation &",
+  titleAccent: "Transformation",
   text: "Transform your HR technology. Deliver better business outcomes. We help enterprises plan, implement and evolve connected HR technology ecosystems through expert consulting, engineering and quality-driven delivery.",
   primary: "Talk to an Implementation Expert",
   secondary: "Explore Capabilities",

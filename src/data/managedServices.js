@@ -4,7 +4,8 @@
 
 export const hero = {
   eyebrow: "Collaborative HR Technology Services",
-  title: "A Stronger HR Technology Team. Working Together.",
+  title: "A Stronger HR Technology Team.",
+  titleAccent: "Working Together.",
   text: "Your team knows your business. We bring the HR technology expertise, engineering capability and delivery support to help you move forward together. Collaborate with Techlinx to manage, support and evolve your HR technology ecosystem.",
   primary: "Start a Conversation",
   secondary: "Discover our approach",

@@ -4,7 +4,8 @@
 
 export const hero = {
   eyebrow: "Techlinx Partner Network",
-  title: "Building Better HR Technology Ecosystems Together.",
+  title: "Building Better HR Technology Ecosystems",
+  titleAccent: "Together.",
   text: "We collaborate with HR technology vendors, consulting firms and system integrators to turn complex technology needs into dependable implementation, integration and delivery outcomes.",
   primary: "Explore a Partnership",
   secondary: "Partnership Models",

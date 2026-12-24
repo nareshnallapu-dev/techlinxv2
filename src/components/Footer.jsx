@@ -55,7 +55,7 @@ const columns = [
     links: [
       { label: "Implementation & Transformation", href: "/solutions/enterprise-solutions" },
       { label: "Integration Engineering", href: "/solutions/enterprise-integrations" },
-            { label: "Enterprise HR Technology", desc: "Connect your HR tech ecosystem", href: "/solutions/enterprise-solutions#ecosystem" },
+      // { label: "Enterprise HR Technology", desc: "Connect your HR tech ecosystem", href: "/solutions/enterprise-solutions#ecosystem" },
       { label: "AI & Automation", href: "/solutions/ai-automation" },
     ],
   },
@@ -63,9 +63,9 @@ const columns = [
     title: "Services",
     links: [
       // { label: "HR Technology", href: "/#solutions" },
-      { label: "Phenom Admin Services", href: "/managed-services/admin-services" },
-      { label: "Collaborative HR Tech Services", href: "/managed-services/collaborative-managed-services" },
-      { label: "Delivery Excellence & Quality Assurance", href: "/solutions/qa-engineering" },
+      { label: "Phenom Admin Services", href: "/services/admin-services" },
+      { label: "Managed Services", href: "/services/collaborative-managed-services" },
+      { label: "Delivery Excellence & Quality Assurance", href: "/services/qa-engineering" },
     ],
   },
 ];

@@ -10,7 +10,7 @@ const links = [
     children: [
       { label: "Implementation & Transformation", desc: "End-to-end HR technology at enterprise scale", href: "/solutions/enterprise-solutions" },
       { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
-      { label: "Enterprise HR Technology", desc: "Connect your HR tech ecosystem", href: "/solutions/enterprise-solutions#ecosystem" },
+      // { label: "Enterprise HR Technology", desc: "Connect your HR tech ecosystem", href: "/solutions/enterprise-solutions#ecosystem" },
       // { label: "Integration Engineering", desc: "Connect and support your HR tech ecosystem", href: "/solutions/enterprise-integrations" },
       { label: "AI & Automation", desc: "Phenom AI and HR process automation", href: "/solutions/ai-automation" },
     ],

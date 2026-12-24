@@ -119,7 +119,7 @@ export const privacy = {
       id: "contact", title: "13. Contact us", short: "Contact",
       blocks: [
         { p: "For privacy questions or requests, contact:" },
-        { p: "**Techlinx IT Services Pvt Ltd.**\n **Address**: 6th floor, White Field Rd, Laxmi Cyber City, Whitefields, HITEC City, Kondapur, Telangana 500081.\nEmail: [info@techlinx.ai](mailto:info@techlinx.ai)\nWebsite: [www.techlinx.ai](https://www.techlinx.ai)" },
+        { p: "**Techlinx IT Services Pvt Ltd.**\n **Address**: 6th floor, White Field Rd, Laxmi Cyber City, Whitefields, HITEC City, Kondapur, Hyderabad, Telangana 500081.\nEmail: [info@techlinx.ai](mailto:info@techlinx.ai)\nWebsite: [www.techlinx.ai](https://www.techlinx.ai)" },
         { note: "If a separate customer agreement, data processing agreement or product-specific privacy notice applies to your information, that document may supplement or take precedence over this website Policy for the relevant processing." },
       ],
     },
@@ -232,7 +232,7 @@ export const terms = {
       id: "contact", title: "14. Contact", short: "Contact",
       blocks: [
         { p: "For questions about these Terms, contact:" },
-        { p: "**Techlinx IT Services Pvt Ltd.**\n**Address**: 6th floor, White Field Rd, Laxmi Cyber City, Whitefields, HITEC City, Kondapur, Telangana 500081\nEmail: [info@techlinx.ai](https://www.techlinx.ai)\nWebsite: [www.techlinx.ai](https://www.techlinx.ai)" },
+        { p: "**Techlinx IT Services Pvt Ltd.**\n**Address**: 6th floor, White Field Rd, Laxmi Cyber City, Whitefields, HITEC City, Kondapur, Hyderabad, Telangana 500081\nEmail: [info@techlinx.ai](https://www.techlinx.ai)\nWebsite: [www.techlinx.ai](https://www.techlinx.ai)" },
         { note: "These Terms apply to website use only. Commercial services, project delivery, software access, support and data processing should be governed by separately agreed contracts and applicable service terms." },
       ],
     },

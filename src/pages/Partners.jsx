@@ -161,11 +161,14 @@ export default function Partners() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-brand-950 via-brand-800 to-brand-600 px-4 pb-20 pt-14 text-white sm:px-6 lg:px-8 lg:pb-28 lg:pt-20">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-28 h-96 w-96 rounded-full border border-white/10 shadow-[0_0_0_42px_rgba(255,255,255,0.025),0_0_0_88px_rgba(255,255,255,0.02)]" />
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-400/20 blur-3xl" />
         <div className={`${container} relative grid items-center gap-12 lg:grid-cols-1 lg:gap-14`}>
           <div>
             <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">{hero.eyebrow}</p>
-            <h1 className="mt-5 text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-[3.4rem]">{hero.title}</h1>
+            <h1 className="mt-5 text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-[3.4rem]">{hero.title}
+              <span className="block text-brand-300">{hero.titleAccent}</span>
+            </h1>
             <p className="mt-6 max-w-4xl leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a href="#partner-enquiry" className="btn-primary">{hero.primary} <ArrowRight className="h-4 w-4" /></a>

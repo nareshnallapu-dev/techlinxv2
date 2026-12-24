@@ -4,7 +4,8 @@
 
 export const hero = {
   eyebrow: "Integration Engineering",
-  title: "Connecting HR Technology. Engineering Seamless Integration.",
+  title: "Connecting HR Technology.",
+  titleAccent: "Engineering Seamless Integration.",
   text: "We help enterprises connect their HR technology ecosystem through integration engineering, API development and dependable data exchange. From individual system connections to complex enterprise workflows, Techlinx helps make technology work together.",
   primary: "Discuss Your Integration Requirements",
   secondary: "Explore our capabilities",

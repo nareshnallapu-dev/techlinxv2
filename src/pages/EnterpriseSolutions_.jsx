@@ -47,7 +47,9 @@ export default function Implementation({ onContact }) {
         <div className={`${container} relative grid items-center gap-12 max-w-7xl lg:grid-cols-1 lg:gap-16`}>
           <div>
             <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">{hero.eyebrow}</p>
-            <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.4rem]">{hero.title}</h1>
+            <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.4rem]">{hero.title}
+              <span className="block text-brand-300">{hero.titleAccent}</span>
+            </h1>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-brand-50 sm:text-lg">{hero.text}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <button onClick={onContact} className="btn-primary">
