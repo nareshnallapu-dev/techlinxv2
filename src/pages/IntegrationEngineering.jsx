@@ -131,9 +131,9 @@ export default function IntegrationEngineering({ onContact }) {
             </div>
           </div>
           <div className="rounded-2xl border border-white/20 bg-white/10 p-6 backdrop-blur-sm sm:p-8">
-            <span className="inline-block rounded-full border border-white/25 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-brand-100">
+            {/* <span className="inline-block rounded-full border border-white/25 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-brand-100">
               {connect.note.status}
-            </span>
+            </span> */}
             <h3 className="mt-4 text-lg font-bold">{connect.note.title}</h3>
             <p className="mt-2 text-sm leading-relaxed text-brand-100">{connect.note.text}</p>
           </div>

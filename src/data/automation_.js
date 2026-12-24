@@ -58,8 +58,8 @@ export const apply = {
 
 export const assistant = {
   badge: "Upcoming Solution · In Development",
-  eyebrow: "Phenom Virtual Assistant",
-  title: "A Smarter Support Experience for the Phenom Ecosystem.",
+  eyebrow: "AI Virtual Assistant",
+  title: "A Smarter Support Experience for the HR Ecosystem.",
   paragraphs: [
     "Techlinx is developing an AI-powered virtual assistant designed to help Phenom customers get answers, guidance and support through a conversational experience.",
     "The assistant is envisioned to use a curated knowledge base to respond to common product and platform questions. When a question needs further investigation or is not covered by available knowledge, it can be routed to the Techlinx support team—with the conversation context—so a person can follow up.",
@@ -67,7 +67,7 @@ export const assistant = {
   ],
   cta: "Discuss the Upcoming Assistant",
   panel: {
-    name: "Phenom Virtual Assistant",
+    name: "AI Virtual Assistant",
     sub: "Concept interaction · illustrative",
     chat: [
       { from: "user", text: "How do I update a career site page?" },

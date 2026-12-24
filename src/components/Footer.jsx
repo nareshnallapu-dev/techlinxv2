@@ -45,7 +45,8 @@ const columns = [
     links: [
       { label: "About Us", href: "/about" },
       { label: "Our Approach", href: "/about#approach" },
-      { label: "Integration Engineering", href: "/solutions/enterprise-integrations" },
+      { label: "Partners", href: "/solutions/enterprise-integrations" },
+      { label: "Careers", href: "/careers" },
       { label: "Contact", action: "contact" },
     ],
   },
@@ -53,8 +54,9 @@ const columns = [
     title: "Solutions",
     links: [
       { label: "Implementation & Transformation", href: "/solutions/enterprise-solutions" },
+      { label: "Integration Engineering", href: "/solutions/enterprise-integrations" },
+            { label: "Enterprise HR Technology", desc: "Connect your HR tech ecosystem", href: "/solutions/enterprise-solutions#ecosystem" },
       { label: "AI & Automation", href: "/solutions/ai-automation" },
-      { label: "Delivery Excellence & Quality Assurance", href: "/solutions/qa-engineering" },
     ],
   },
   {
@@ -63,6 +65,7 @@ const columns = [
       { label: "HR Technology", href: "/#solutions" },
       { label: "Phenom Admin Services", href: "/managed-services/admin-services" },
       { label: "Collaborative HR Tech Services", href: "/managed-services/collaborative-managed-services" },
+      { label: "Delivery Excellence & Quality Assurance", href: "/solutions/qa-engineering" },
     ],
   },
 ];
@@ -134,7 +137,7 @@ export default function Footer({ onContact }) {
                     LinkedIn
                   </a>
                 </li> */}
-                <li className="flex items-start gap-3">
+                {/* <li className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address)}`}
@@ -144,7 +147,7 @@ export default function Footer({ onContact }) {
                   >
                     {site.address}
                   </a>
-                </li>
+                </li> */}
               </ul>
             </div>
           </div>

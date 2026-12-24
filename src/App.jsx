@@ -16,6 +16,7 @@ import ManagedServices from "./pages/CollaborativeManagedServices.jsx";
 import AdminServices from "./pages/AdminServices.jsx";
 import PrivacyPolicy from "./pages/PrivacyPolicy.jsx";
 import TermsOfUse from "./pages/TermsOfUse.jsx";
+import Partners from "./pages/Partners.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 // Scrolls to the #hash target on navigation, or to the top for a new page.
@@ -79,6 +80,7 @@ export default function App() {
             path="/managed-services/admin-services"
             element={<AdminServices onContact={openContact} />}
           />
+          <Route path="/partners" element={<Partners />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-of-use" element={<TermsOfUse />} />
           <Route path="*" element={<NotFound onContact={openContact} />} />

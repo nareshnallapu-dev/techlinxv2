@@ -83,9 +83,9 @@ export default function LegalPage({ doc }) {
           <p className="mt-8 text-[11px] font-medium uppercase tracking-[0.3em] text-brand-200 sm:text-xs">Legal &amp; Compliance</p>
           <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">{doc.title}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-brand-50">{doc.intro}</p>
-          <p className="mt-5 text-sm text-brand-200">
+          {/* <p className="mt-5 text-sm text-brand-200">
             Effective date: {doc.effective} <span className="mx-2 opacity-50">|</span> Last updated: {doc.updated}
-          </p>
+          </p> */}
         </div>
       </section>
 
@@ -116,11 +116,11 @@ export default function LegalPage({ doc }) {
           </aside>
 
           <article className="min-w-0 max-w-3xl">
-            {doc.draftNote && (
+            {/* {doc.draftNote && (
               <div className="mb-8 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-900">
                 <Inline text={doc.draftNote} />
               </div>
-            )}
+            )} */}
             {doc.sections.map((s) => (
               <section key={s.id} id={s.id} className="mt-10 scroll-mt-24 first-of-type:mt-0">
                 <h2 className="text-xl font-bold tracking-tight text-ink sm:text-2xl">{s.title}</h2>

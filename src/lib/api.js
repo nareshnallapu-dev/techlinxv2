@@ -1,4 +1,7 @@
 // Base URL of the backend. In dev, Vite proxies /api to localhost:5000.
+
+import { Type } from "lucide-react";
+
 // In production set VITE_API_URL (e.g. https://api.yourdomain.com).
 const API_URL = import.meta.env.VITE_API_URL || "";
 
@@ -30,11 +33,15 @@ export async function submitContact(payload) {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: `New enquiry from ${payload.name} – Techlinx`,
+          subject: payload.subject || `New enquiry from ${payload.name} – Techlinx`,
           from_name: "Techlinx IT Services",
           name: payload.name,
           email: payload.email, // Web3Forms uses this as the reply-to address
           mobile: payload.mobile || "-",
+          company: payload.company,
+          website: payload.website,
+          country: payload.country,
+          Type: payload.type,
           interested_in: payload.interest,
           message: payload.message,
           // Honeypot: only sent when a bot ticks it (a browser omits an unticked checkbox)
