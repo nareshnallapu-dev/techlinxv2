@@ -71,8 +71,8 @@ export default function ContactModal({ open, onClose }) {
       >
         <div className="flex items-start justify-between">
           <div>
-            <h3 className="text-xl font-extrabold text-brand-900">Talk to an HR Technology Expert</h3>
-            <p className="mt-1 text-sm text-slate-600">Tell us about your project and we'll get back to you.</p>
+            <h3 className="text-xl font-extrabold text-brand-900">Let’s Build Better HR Technology Together.</h3>
+            <p className="mt-1 text-xs text-slate-600">Tell us about your goals, challenges or upcoming projects. Let’s explore how Techlinx can help you move forward.</p>
           </div>
           <button onClick={handleClose} className="rounded-md p-1.5 text-slate-500 hover:bg-slate-100" aria-label="Close">
             <X className="h-5 w-5" />
@@ -115,7 +115,7 @@ export default function ContactModal({ open, onClose }) {
               </label>
               <label className="text-sm font-medium">
                 Company Name *
-                <input name="company" placeholder="Enter your company name" required value={form.name} onChange={update} className={field} />
+                <input name="company" placeholder="Enter your company name" required value={form.company} onChange={update} className={field} />
               </label>
             </div>
             <div className="grid gap-4 sm:grid-cols-1">
