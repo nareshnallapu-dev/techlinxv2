@@ -60,7 +60,7 @@ export default function App() {
             element={<AiAutomation onContact={openContact} />}
           />
           <Route
-            path="/solutions/qa-engineering"
+            path="/services/qa-engineering"
             element={<QaEngineering onContact={openContact} />}
           />
           <Route
@@ -75,9 +75,9 @@ export default function App() {
             path="/resources/insights/:slug"
             element={<InsightArticle onContact={openContact} />}
           />
-          <Route path="/managed-services/collaborative-managed-services" element={<ManagedServices onContact={openContact} />} />
+          <Route path="/services/collaborative-managed-services" element={<ManagedServices onContact={openContact} />} />
           <Route
-            path="/managed-services/admin-services"
+            path="/services/admin-services"
             element={<AdminServices onContact={openContact} />}
           />
           <Route path="/partners" element={<Partners />} />

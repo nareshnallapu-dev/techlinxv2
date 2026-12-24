@@ -43,9 +43,9 @@ const columns = [
   {
     title: "Company",
     links: [
-      { label: "About Us", href: "/about" },
-      { label: "Our Approach", href: "/about#approach" },
-      { label: "Partners", href: "/solutions/enterprise-integrations" },
+      { label: "About Techlinx", href: "/about" },
+      // { label: "Our Approach", href: "/about#approach" },
+      { label: "Partners", href: "/partners" },
       { label: "Careers", href: "/careers" },
       { label: "Contact", action: "contact" },
     ],
@@ -62,7 +62,7 @@ const columns = [
   {
     title: "Services",
     links: [
-      { label: "HR Technology", href: "/#solutions" },
+      // { label: "HR Technology", href: "/#solutions" },
       { label: "Phenom Admin Services", href: "/managed-services/admin-services" },
       { label: "Collaborative HR Tech Services", href: "/managed-services/collaborative-managed-services" },
       { label: "Delivery Excellence & Quality Assurance", href: "/solutions/qa-engineering" },
@@ -164,8 +164,8 @@ export default function Footer({ onContact }) {
               <LinkedInMark className="h-4 w-4" />
             </a>
             <div className="flex items-center justify-center gap-5 sm:justify-end">
-              <Link to="/privacy-policy" className="hover:text-white">Privacy</Link>
-              <Link to="/terms-of-use" className="hover:text-white">Terms</Link>
+              <Link to="/privacy-policy" className="hover:text-white">Privacy Policy</Link>
+              <Link to="/terms-of-use" className="hover:text-white">Terms of Use</Link>
             </div>
           </div>
         </div>

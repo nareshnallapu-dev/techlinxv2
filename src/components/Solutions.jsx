@@ -8,26 +8,31 @@ const solutions = [
     title: "Implementation & Transformation",
     text: "HR technology consulting, solution design, platform implementation, configuration and enterprise transformation",
     featured: false,
+    href: "/solutions/enterprise-solutions"
   },
   {
     icon: Layers,
     title: "Managed Services",
     text: "Platform administration, production support, enhancements, release management and ongoing operational support.",
+    href: "/services/collaborative-managed-services"
   },
   {
     icon: Network,
     title: "Integration Engineering",
     text: "Enterprise API integrations, ATS, assessment and background verification connectivity, authentication and data orchestration.",
+    href: "/solutions/enterprise-integrations"
   },
   {
     icon: Sparkles,
     title: "Delivery Excellence & Quality Assurance",
     text: "Project governance, risk management, functional and integration testing, automation, UAT and go-live readiness.",
+    href: "/services/qa-engineering"
   },
   {
     icon: ShieldCheck,
     title: "Optimization & Innovation",
     text: "Workflow optimization, process automation, experience enhancements and AI-driven solutions.",
+    href: "/solutions/ai-automation"
   },
 ];
 
@@ -47,10 +52,10 @@ export default function Solutions() {
         </div>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {solutions.map(({ icon: Icon, title, text, featured }) => (
+          {solutions.map(({ icon: Icon, title, text, featured, href }) => (
             <a
               key={title}
-              href="#contact"
+              href={href}
               onClick={(e) => e.preventDefault()}
               className={`group flex flex-col rounded-xl border p-6 transition hover:-translate-y-1 hover:shadow-card ${
                 featured
